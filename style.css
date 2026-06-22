@@ -1,13 +1,15 @@
 body {
-    background-color: #0a1633;
-    color: white;
-    font-family: Arial, sans-serif;
-    margin: 0;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
     text-align: center;
+    margin: 0;
 }
 
+/* Header */
+
 header {
-    padding: 30px;
+    padding: 30px 20px;
 }
 
 header img {
@@ -16,58 +18,84 @@ header img {
 }
 
 h1 {
-    color: #ffd700;
-    font-size: 3rem;
+    color: #facc15;
+    font-size: 4rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
 }
 
-h2 {
-    color: #ffd700;
-    margin-top: 40px;
-}
-
-h3 {
-    color: #ffd700;
-}
+/* Innehåll */
 
 section {
     max-width: 900px;
-    margin: 0 auto 40px auto;
+    margin: 40px auto;
     padding: 0 20px;
 }
 
-p {
-    line-height: 1.7;
+h2 {
+    color: #facc15;
+    margin-bottom: 25px;
 }
+
+h3 {
+    color: #facc15;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Skådespelarlista */
 
 ul {
     list-style: none;
     padding: 0;
 }
 
+li {
+    margin: 8px 0;
+}
+
+/* Trailer */
+
 iframe {
-    border: 3px solid #ffd700;
+    max-width: 100%;
+    border: 3px solid #facc15;
     border-radius: 10px;
 }
 
+/* Länkar */
+
 a {
-    color: #ff4d4d;
-    font-weight: bold;
+    color: #60a5fa;
     text-decoration: none;
+    font-weight: bold;
 }
 
 a:hover {
-    color: #ffd700;
+    color: #93c5fd;
+    text-decoration: underline;
 }
+
+/* Mer information - horisontell lista */
 
 section:last-of-type ul {
     display: flex;
     justify-content: center;
     gap: 40px;
+    flex-wrap: wrap;
 }
+
+/* Footer */
 
 footer {
     background-color: #111111;
-    color: white;
-    padding: 20px;
+    color: #ffffff;
     margin-top: 40px;
+    padding: 15px;
+}
+
+footer p {
+    margin: 5px 0;
 }
